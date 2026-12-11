@@ -1,0 +1,15 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Build output
+build/
+dist/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local runtime data (never commit a wallet address)
+config.json
+*.log
